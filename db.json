@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "taskName": "Clean the house",
+      "assignee": "Patrick",
+      "status": "Completed"
+    },
+    {
+      "id": "2",
+      "taskName": "Prepare dinner",
+      "assignee": "Lily",
+      "status": "Completed"
+    },
+    {
+      "id": "4",
+      "taskName": "Write thesis",
+      "assignee": "Samuel",
+      "status": "In Progress"
+    },
+    {
+      "id": "5",
+      "taskName": "Laundry",
+      "assignee": "Rue",
+      "status": "Not Completed"
+    },
+    {
+      "id": "6",
+      "taskName": "CLI classes week 2",
+      "assignee": "Patrick",
+      "status": "Completed"
+    },
+    {
+      "id": "c173",
+      "taskName": "Get groceries",
+      "assignee": "Hershey",
+      "status": "In Progress"
+    }
+  ]
+}
